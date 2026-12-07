@@ -1,147 +1,147 @@
 {
   "status": "ok",
-  "analysis_date": "2026-12-04",
-  "prediction_date": "2026-12-07",
+  "analysis_date": "2026-12-07",
+  "prediction_date": "2026-12-08",
   "model_version": "multi-tier-v2",
   "universe": "沪深主板",
   "market": {
-    "first_count": 23,
-    "two_plus_count": 9,
-    "zt_count": 32,
-    "max_board": 3
+    "first_count": 37,
+    "two_plus_count": 10,
+    "zt_count": 47,
+    "max_board": 4
   },
   "levels": {
     "1": [
       {
         "rank": 1,
         "level": 1,
-        "code": "603838",
-        "name": "四通股份",
-        "price": 12.86,
-        "score": 0.4736105762550188,
-        "prediction_date": "2026-12-07",
-        "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
-        "suspected_one_word": true,
-        "intraday_range_pct": 0.0
+        "code": "002713",
+        "name": "东易日盛",
+        "price": 7.99,
+        "score": 0.21951081443407253,
+        "prediction_date": "2026-12-08",
+        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
+        "suspected_one_word": false,
+        "intraday_range_pct": 7.438
       },
       {
         "rank": 2,
         "level": 1,
-        "code": "002086",
-        "name": "东方海洋",
-        "price": 4.91,
-        "score": 0.24212012755156212,
-        "prediction_date": "2026-12-07",
+        "code": "000711",
+        "name": "京蓝科技",
+        "price": 4.48,
+        "score": 0.2132364305320093,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 8.072
+        "intraday_range_pct": 7.125
       },
       {
         "rank": 3,
         "level": 1,
-        "code": "603038",
-        "name": "华立股份",
-        "price": 13.06,
-        "score": 0.21244438003819544,
-        "prediction_date": "2026-12-07",
+        "code": "000062",
+        "name": "深圳华强",
+        "price": 29.34,
+        "score": 0.21030148513229008,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 9.773
+        "intraday_range_pct": 11.249
       },
       {
         "rank": 4,
         "level": 1,
-        "code": "600410",
-        "name": "华胜天成",
-        "price": 27.5,
-        "score": 0.188495617677045,
-        "prediction_date": "2026-12-07",
+        "code": "603080",
+        "name": "新疆火炬",
+        "price": 21.71,
+        "score": 0.17489864696111823,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 9.92
+        "intraday_range_pct": 12.867
       },
       {
         "rank": 5,
         "level": 1,
-        "code": "000628",
-        "name": "高新发展",
-        "price": 55.47,
-        "score": 0.17606605888565002,
-        "prediction_date": "2026-12-07",
+        "code": "603273",
+        "name": "天元智能",
+        "price": 13.21,
+        "score": 0.17255756223820343,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 11.898
+        "intraday_range_pct": 6.078
       },
       {
         "rank": 6,
         "level": 1,
-        "code": "000521",
-        "name": "长虹美菱",
-        "price": 5.02,
-        "score": 0.17245590823148746,
-        "prediction_date": "2026-12-07",
+        "code": "600356",
+        "name": "恒丰纸业",
+        "price": 10.58,
+        "score": 0.17243795926315428,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 10.088
+        "intraday_range_pct": 9.148
       },
       {
         "rank": 7,
         "level": 1,
-        "code": "600839",
-        "name": "四川长虹",
-        "price": 8.6,
-        "score": 0.164363309642841,
-        "prediction_date": "2026-12-07",
+        "code": "002195",
+        "name": "岩山科技",
+        "price": 5.7,
+        "score": 0.16691428248657036,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 13.811
+        "intraday_range_pct": 11.004
       },
       {
         "rank": 8,
         "level": 1,
-        "code": "600371",
-        "name": "万向德农",
-        "price": 13.31,
-        "score": 0.16405952979019445,
-        "prediction_date": "2026-12-07",
+        "code": "603708",
+        "name": "家家悦",
+        "price": 11.06,
+        "score": 0.16576055792774658,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 10.579
+        "intraday_range_pct": 13.234
       },
       {
         "rank": 9,
         "level": 1,
-        "code": "002026",
-        "name": "山东威达",
-        "price": 16.08,
-        "score": 0.16057713013020186,
-        "prediction_date": "2026-12-07",
+        "code": "603118",
+        "name": "共进股份",
+        "price": 15.53,
+        "score": 0.1583436868553158,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 9.986
+        "intraday_range_pct": 11.686
       },
       {
         "rank": 10,
         "level": 1,
-        "code": "000066",
-        "name": "中国长城",
-        "price": 14.17,
-        "score": 0.15289883408778063,
-        "prediction_date": "2026-12-07",
+        "code": "002990",
+        "name": "盛视科技",
+        "price": 36.66,
+        "score": 0.15684247995887526,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 9.006
+        "intraday_range_pct": 11.371
       }
     ],
     "2": [
       {
         "rank": 1,
         "level": 2,
-        "code": "000555",
-        "name": "神州信息",
-        "price": 11.8,
-        "score": 0.6618092459840555,
-        "prediction_date": "2026-12-07",
+        "code": "603038",
+        "name": "华立股份",
+        "price": 14.37,
+        "score": 0.7504340467863889,
+        "prediction_date": "2026-12-08",
         "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
         "suspected_one_word": true,
         "intraday_range_pct": 0.0
@@ -149,11 +149,11 @@
       {
         "rank": 2,
         "level": 2,
-        "code": "002226",
-        "name": "江南化工",
-        "price": 7.46,
-        "score": 0.6391345893493856,
-        "prediction_date": "2026-12-07",
+        "code": "603838",
+        "name": "四通股份",
+        "price": 14.15,
+        "score": 0.7093637670384104,
+        "prediction_date": "2026-12-08",
         "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
         "suspected_one_word": true,
         "intraday_range_pct": 0.0
@@ -161,101 +161,114 @@
       {
         "rank": 3,
         "level": 2,
-        "code": "002268",
-        "name": "电科网安",
-        "price": 16.91,
-        "score": 0.6167738828659048,
-        "prediction_date": "2026-12-07",
-        "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
-        "suspected_one_word": true,
-        "intraday_range_pct": 0.0
+        "code": "000521",
+        "name": "长虹美菱",
+        "price": 5.52,
+        "score": 0.31960562357736677,
+        "prediction_date": "2026-12-08",
+        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
+        "suspected_one_word": false,
+        "intraday_range_pct": 4.183
       },
       {
         "rank": 4,
         "level": 2,
-        "code": "001255",
-        "name": "博菲电气",
-        "price": 25.51,
-        "score": 0.21342647443999865,
-        "prediction_date": "2026-12-07",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 4.614
+        "code": "002855",
+        "name": "捷荣技术",
+        "price": 13.11,
+        "score": 0.2662920205898442,
+        "prediction_date": "2026-12-08",
+        "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
+        "suspected_one_word": true,
+        "intraday_range_pct": 0.084
       },
       {
         "rank": 5,
         "level": 2,
-        "code": "000545",
-        "name": "金浦钛业",
-        "price": 2.2,
-        "score": 0.2125068956285488,
-        "prediction_date": "2026-12-07",
+        "code": "603919",
+        "name": "金徽酒",
+        "price": 18.92,
+        "score": 0.2619839876291939,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 7.0
-      },
-      {
-        "rank": 6,
-        "level": 2,
-        "code": "603169",
-        "name": "兰石重装",
-        "price": 5.7,
-        "score": 0.19225689902409274,
-        "prediction_date": "2026-12-07",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 13.127
+        "intraday_range_pct": 10.523
       }
     ],
     "3": [
       {
         "rank": 1,
         "level": 3,
+        "code": "000555",
+        "name": "神州信息",
+        "price": 12.98,
+        "score": 0.4875217290796356,
+        "prediction_date": "2026-12-08",
+        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
+        "suspected_one_word": false,
+        "intraday_range_pct": 2.542
+      },
+      {
+        "rank": 2,
+        "level": 3,
+        "code": "001255",
+        "name": "博菲电气",
+        "price": 28.06,
+        "score": 0.38339707339796675,
+        "prediction_date": "2026-12-08",
+        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
+        "suspected_one_word": false,
+        "intraday_range_pct": 4.822
+      },
+      {
+        "rank": 3,
+        "level": 3,
+        "code": "002268",
+        "name": "电科网安",
+        "price": 18.6,
+        "score": 0.36565585031499037,
+        "prediction_date": "2026-12-08",
+        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
+        "suspected_one_word": false,
+        "intraday_range_pct": 4.967
+      }
+    ],
+    "4": [
+      {
+        "rank": 1,
+        "level": 4,
         "code": "603232",
         "name": "格尔软件",
-        "price": 19.37,
-        "score": 0.8478227023047155,
-        "prediction_date": "2026-12-07",
+        "price": 21.31,
+        "score": 0.5829244246357915,
+        "prediction_date": "2026-12-08",
         "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
         "suspected_one_word": true,
         "intraday_range_pct": 0.0
       },
       {
         "rank": 2,
-        "level": 3,
-        "code": "600198",
-        "name": "大唐电信",
-        "price": 8.01,
-        "score": 0.5174316461692451,
-        "prediction_date": "2026-12-07",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 3.159
-      },
-      {
-        "rank": 3,
-        "level": 3,
+        "level": 4,
         "code": "000536",
         "name": "华映科技",
-        "price": 3.97,
-        "score": 0.44513590500658645,
-        "prediction_date": "2026-12-07",
+        "price": 4.37,
+        "score": 0.0794945488780148,
+        "prediction_date": "2026-12-08",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 16.343
+        "intraday_range_pct": 6.801
       }
     ],
-    "4": [],
     "5": [],
     "6": []
   },
   "first_to_third": {
     "status": "ok",
     "model_version": "first-board-to-third-v1",
-    "analysis_date": "2026-12-04",
-    "entry_date": "2026-12-07",
-    "target_3plus_date": "2026-12-08",
-    "candidate_n": 23,
+    "analysis_date": "2026-12-07",
+    "entry_date": "2026-12-08",
+    "target_3plus_date": "2026-12-09",
+    "candidate_n": 37,
     "entry_gap_rule": {
       "min_pct": -2.0,
       "max_pct": 3.0,
@@ -263,193 +276,193 @@
     },
     "rank_reach_3plus": [
       {
-        "code": "603838",
-        "name": "四通股份",
-        "price": 12.86,
-        "p_reach_3plus": 0.25836492528824867,
-        "p_tradeable_3plus": 0.005784626901670889,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 1
-      },
-      {
-        "code": "603038",
-        "name": "华立股份",
-        "price": 13.06,
-        "p_reach_3plus": 0.0622196368205859,
-        "p_tradeable_3plus": 0.021768272388613955,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 7
-      },
-      {
-        "code": "000066",
-        "name": "中国长城",
-        "price": 14.17,
-        "p_reach_3plus": 0.061858556991564555,
-        "p_tradeable_3plus": 0.025726803586979746,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 4
-      },
-      {
-        "code": "600120",
-        "name": "浙江东方",
-        "price": 4.6,
-        "p_reach_3plus": 0.05766232794121406,
-        "p_tradeable_3plus": 0.0274467775358655,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 1
-      },
-      {
-        "code": "000521",
-        "name": "长虹美菱",
-        "price": 5.02,
-        "p_reach_3plus": 0.05224534707197406,
-        "p_tradeable_3plus": 0.015074580054066814,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 5
-      },
-      {
-        "code": "600410",
-        "name": "华胜天成",
-        "price": 27.5,
-        "p_reach_3plus": 0.05102419067411673,
-        "p_tradeable_3plus": 0.01564264080184436,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 6
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "price": 4.91,
-        "p_reach_3plus": 0.05002235731968947,
-        "p_tradeable_3plus": 0.017586748549908503,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 7
-      },
-      {
-        "code": "600371",
-        "name": "万向德农",
-        "price": 13.31,
-        "p_reach_3plus": 0.05000211255553515,
-        "p_tradeable_3plus": 0.0167598863958279,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 8
-      },
-      {
-        "code": "002298",
-        "name": "中电鑫龙",
-        "price": 8.69,
-        "p_reach_3plus": 0.048928983973730786,
-        "p_tradeable_3plus": 0.024293366010840877,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 5
-      },
-      {
-        "code": "002026",
-        "name": "山东威达",
-        "price": 16.08,
-        "p_reach_3plus": 0.046116577632336814,
-        "p_tradeable_3plus": 0.020036748315959422,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 9
-      }
-    ],
-    "rank_tradeable_3plus": [
-      {
-        "code": "600120",
-        "name": "浙江东方",
-        "price": 4.6,
-        "p_reach_3plus": 0.05766232794121406,
-        "p_tradeable_3plus": 0.0274467775358655,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 1
-      },
-      {
-        "code": "600171",
-        "name": "上海贝岭",
-        "price": 21.63,
-        "p_reach_3plus": 0.0456626536069635,
-        "p_tradeable_3plus": 0.026654441716460864,
+        "code": "600356",
+        "name": "恒丰纸业",
+        "price": 10.58,
+        "p_reach_3plus": 0.06795512972806662,
+        "p_tradeable_3plus": 0.014007206498282078,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 2
       },
       {
-        "code": "600571",
-        "name": "信雅达",
-        "price": 10.69,
-        "p_reach_3plus": 0.04145679330409944,
-        "p_tradeable_3plus": 0.026274951713465246,
+        "code": "002713",
+        "name": "东易日盛",
+        "price": 7.99,
+        "p_reach_3plus": 0.05994845674535259,
+        "p_tradeable_3plus": 0.010330591739184694,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 2
+      },
+      {
+        "code": "000062",
+        "name": "深圳华强",
+        "price": 29.34,
+        "p_reach_3plus": 0.05207763559310219,
+        "p_tradeable_3plus": 0.013975598120697433,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 3
       },
       {
-        "code": "000066",
-        "name": "中国长城",
-        "price": 14.17,
-        "p_reach_3plus": 0.061858556991564555,
-        "p_tradeable_3plus": 0.025726803586979746,
+        "code": "000711",
+        "name": "京蓝科技",
+        "price": 4.48,
+        "p_reach_3plus": 0.048501101863170464,
+        "p_tradeable_3plus": 0.009382550943222703,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 4
       },
       {
-        "code": "002298",
-        "name": "中电鑫龙",
-        "price": 8.69,
-        "p_reach_3plus": 0.048928983973730786,
-        "p_tradeable_3plus": 0.024293366010840877,
+        "code": "603273",
+        "name": "天元智能",
+        "price": 13.21,
+        "p_reach_3plus": 0.04819278518334611,
+        "p_tradeable_3plus": 0.007747811610073616,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 5
       },
       {
-        "code": "605018",
-        "name": "长华集团",
-        "price": 13.06,
-        "p_reach_3plus": 0.04258679523947223,
-        "p_tradeable_3plus": 0.022505127309131134,
+        "code": "002568",
+        "name": "百润股份",
+        "price": 18.92,
+        "p_reach_3plus": 0.04365131715936766,
+        "p_tradeable_3plus": 0.009368176944449979,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 6
       },
       {
-        "code": "603038",
-        "name": "华立股份",
-        "price": 13.06,
-        "p_reach_3plus": 0.0622196368205859,
-        "p_tradeable_3plus": 0.021768272388613955,
+        "code": "000721",
+        "name": "西安饮食",
+        "price": 6.24,
+        "p_reach_3plus": 0.0411729298890334,
+        "p_tradeable_3plus": 0.009363542495577061,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 7
       },
       {
-        "code": "002855",
-        "name": "捷荣技术",
-        "price": 11.92,
-        "p_reach_3plus": 0.04140554171383998,
-        "p_tradeable_3plus": 0.021228181019516956,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 8
-      },
-      {
-        "code": "002026",
-        "name": "山东威达",
-        "price": 16.08,
-        "p_reach_3plus": 0.046116577632336814,
-        "p_tradeable_3plus": 0.020036748315959422,
+        "code": "002990",
+        "name": "盛视科技",
+        "price": 36.66,
+        "p_reach_3plus": 0.041158488498001244,
+        "p_tradeable_3plus": 0.010866468035817953,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 9
       },
       {
-        "code": "603919",
-        "name": "金徽酒",
-        "price": 17.2,
-        "p_reach_3plus": 0.0417470388240141,
-        "p_tradeable_3plus": 0.019620515095168708,
+        "code": "002195",
+        "name": "岩山科技",
+        "price": 5.7,
+        "p_reach_3plus": 0.04101350845186549,
+        "p_tradeable_3plus": 0.006594367420834851,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 9
+      },
+      {
+        "code": "603080",
+        "name": "新疆火炬",
+        "price": 21.71,
+        "p_reach_3plus": 0.03883364107643661,
+        "p_tradeable_3plus": 0.010768679516957149,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 10
+      }
+    ],
+    "rank_tradeable_3plus": [
+      {
+        "code": "002868",
+        "name": "绿康生化",
+        "price": 18.14,
+        "p_reach_3plus": 0.03820863631335799,
+        "p_tradeable_3plus": 0.014338000354152593,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 1
+      },
+      {
+        "code": "600356",
+        "name": "恒丰纸业",
+        "price": 10.58,
+        "p_reach_3plus": 0.06795512972806662,
+        "p_tradeable_3plus": 0.014007206498282078,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 2
+      },
+      {
+        "code": "000062",
+        "name": "深圳华强",
+        "price": 29.34,
+        "p_reach_3plus": 0.05207763559310219,
+        "p_tradeable_3plus": 0.013975598120697433,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 3
+      },
+      {
+        "code": "600235",
+        "name": "民丰特纸",
+        "price": 5.67,
+        "p_reach_3plus": 0.02933126216370725,
+        "p_tradeable_3plus": 0.013146523534939267,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 4
+      },
+      {
+        "code": "603708",
+        "name": "家家悦",
+        "price": 11.06,
+        "p_reach_3plus": 0.035368926854432825,
+        "p_tradeable_3plus": 0.011707188972336031,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 5
+      },
+      {
+        "code": "600280",
+        "name": "中央商场",
+        "price": 3.18,
+        "p_reach_3plus": 0.03853340897925464,
+        "p_tradeable_3plus": 0.011575432587047607,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 6
+      },
+      {
+        "code": "002900",
+        "name": "哈三联",
+        "price": 11.76,
+        "p_reach_3plus": 0.033525398019858585,
+        "p_tradeable_3plus": 0.011397519084433408,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 7
+      },
+      {
+        "code": "002372",
+        "name": "伟星新材",
+        "price": 8.65,
+        "p_reach_3plus": 0.03530988762274103,
+        "p_tradeable_3plus": 0.011272509838161282,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 8
+      },
+      {
+        "code": "002990",
+        "name": "盛视科技",
+        "price": 36.66,
+        "p_reach_3plus": 0.041158488498001244,
+        "p_tradeable_3plus": 0.010866468035817953,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 9
+      },
+      {
+        "code": "603080",
+        "name": "新疆火炬",
+        "price": 21.71,
+        "p_reach_3plus": 0.03883364107643661,
+        "p_tradeable_3plus": 0.010768679516957149,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 10
       }
     ]
   },
-  "analysis_mode": "盘后：当日已完成日K",
-  "run_at": "2026-12-04T22:33:18+08:00",
-  "quote_snapshot_at": "2026-12-04T22:33:18+08:00",
+  "analysis_mode": "盘前：最近已完成交易日日K",
+  "run_at": "2026-12-08T02:50:56+08:00",
+  "quote_snapshot_at": "2026-12-08T02:50:56+08:00",
   "live_quote_count": null,
-  "source_latest_kline_date": "2026-12-04",
-  "failed": 6
+  "source_latest_kline_date": "2026-12-07",
+  "failed": 5
 }
