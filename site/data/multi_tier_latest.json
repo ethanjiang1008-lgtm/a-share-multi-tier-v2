@@ -1,25 +1,25 @@
 {
   "status": "ok",
-  "analysis_date": "2026-12-14",
-  "prediction_date": "2026-12-15",
+  "analysis_date": "2026-12-16",
+  "prediction_date": "2026-12-17",
   "model_version": "multi-tier-v2",
   "universe": "沪深主板",
   "market": {
-    "first_count": 33,
-    "two_plus_count": 14,
-    "zt_count": 47,
-    "max_board": 6
+    "first_count": 12,
+    "two_plus_count": 5,
+    "zt_count": 17,
+    "max_board": 3
   },
   "levels": {
     "1": [
       {
         "rank": 1,
         "level": 1,
-        "code": "002364",
-        "name": "中恒电气",
-        "price": 23.64,
-        "score": 0.4129202737426539,
-        "prediction_date": "2026-12-15",
+        "code": "601777",
+        "name": "千里科技",
+        "price": 6.78,
+        "score": 0.10312545644635691,
+        "prediction_date": "2026-12-17",
         "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
         "suspected_one_word": true,
         "intraday_range_pct": 0.0
@@ -27,284 +27,187 @@
       {
         "rank": 2,
         "level": 1,
-        "code": "001259",
-        "name": "利仁科技",
-        "price": 36.97,
-        "score": 0.2712089578478618,
-        "prediction_date": "2026-12-15",
+        "code": "002045",
+        "name": "国光电器",
+        "price": 11.13,
+        "score": 0.04320785836155113,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 3.749
+        "intraday_range_pct": 0.296
       },
       {
         "rank": 3,
         "level": 1,
-        "code": "002086",
-        "name": "东方海洋",
-        "price": 6.58,
-        "score": 0.21629524434237896,
-        "prediction_date": "2026-12-15",
+        "code": "000818",
+        "name": "航锦科技",
+        "price": 11.33,
+        "score": 0.024469581780692893,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 8.194
+        "intraday_range_pct": 15.34
       },
       {
         "rank": 4,
         "level": 1,
-        "code": "603667",
-        "name": "五洲新春",
-        "price": 61.04,
-        "score": 0.2149091506023128,
-        "prediction_date": "2026-12-15",
+        "code": "000068",
+        "name": "华控赛格",
+        "price": 2.92,
+        "score": 0.02392812035313333,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 5.01
+        "intraday_range_pct": 10.189
       },
       {
         "rank": 5,
         "level": 1,
-        "code": "603915",
-        "name": "国茂股份",
-        "price": 17.6,
-        "score": 0.20537071270565568,
-        "prediction_date": "2026-12-15",
+        "code": "603337",
+        "name": "杰克科技",
+        "price": 46.34,
+        "score": 0.023475259118354144,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 4.063
+        "intraday_range_pct": 9.827
       },
       {
         "rank": 6,
         "level": 1,
-        "code": "605099",
-        "name": "共创草坪",
-        "price": 31.93,
-        "score": 0.19917781512831623,
-        "prediction_date": "2026-12-15",
+        "code": "000546",
+        "name": "金圆股份",
+        "price": 3.93,
+        "score": 0.020349435811680097,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 3.307
+        "intraday_range_pct": 11.485
       },
       {
         "rank": 7,
         "level": 1,
-        "code": "600376",
-        "name": "首开股份",
-        "price": 2.62,
-        "score": 0.1915872492712384,
-        "prediction_date": "2026-12-15",
+        "code": "603728",
+        "name": "鸣志电器",
+        "price": 60.45,
+        "score": 0.018059823241718335,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 8.824
+        "intraday_range_pct": 10.828
       },
       {
         "rank": 8,
         "level": 1,
-        "code": "001201",
-        "name": "东瑞股份",
-        "price": 22.28,
-        "score": 0.18948935577687032,
-        "prediction_date": "2026-12-15",
+        "code": "002692",
+        "name": "远程股份",
+        "price": 4.17,
+        "score": 0.017368324614299598,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 7.753
+        "intraday_range_pct": 11.082
       },
       {
         "rank": 9,
         "level": 1,
-        "code": "002467",
-        "name": "二六三",
-        "price": 5.79,
-        "score": 0.1811895597973411,
-        "prediction_date": "2026-12-15",
+        "code": "603933",
+        "name": "睿能科技",
+        "price": 17.97,
+        "score": 0.01704527857620932,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 15.97
+        "intraday_range_pct": 10.588
       },
       {
         "rank": 10,
         "level": 1,
-        "code": "600223",
-        "name": "福瑞达",
-        "price": 6.13,
-        "score": 0.17456271077670937,
-        "prediction_date": "2026-12-15",
+        "code": "002212",
+        "name": "天融信",
+        "price": 6.97,
+        "score": 0.016831726732247494,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 11.131
+        "intraday_range_pct": 11.672
       }
     ],
     "2": [
       {
         "rank": 1,
         "level": 2,
-        "code": "600126",
-        "name": "杭钢股份",
-        "price": 6.51,
-        "score": 0.666861809322736,
-        "prediction_date": "2026-12-15",
-        "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
-        "suspected_one_word": true,
-        "intraday_range_pct": 0.0
+        "code": "600877",
+        "name": "电科芯片",
+        "price": 12.45,
+        "score": 0.16118906766975757,
+        "prediction_date": "2026-12-17",
+        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
+        "suspected_one_word": false,
+        "intraday_range_pct": 8.392
       },
       {
         "rank": 2,
         "level": 2,
-        "code": "002432",
-        "name": "九安医疗",
-        "price": 60.51,
-        "score": 0.6634142972535013,
-        "prediction_date": "2026-12-15",
-        "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
-        "suspected_one_word": true,
-        "intraday_range_pct": 0.0
+        "code": "603400",
+        "name": "华之杰",
+        "price": 37.51,
+        "score": 0.14955636852520693,
+        "prediction_date": "2026-12-17",
+        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
+        "suspected_one_word": false,
+        "intraday_range_pct": 2.023
       },
       {
         "rank": 3,
         "level": 2,
-        "code": "000818",
-        "name": "航锦科技",
-        "price": 11.35,
-        "score": 0.6193728469220299,
-        "prediction_date": "2026-12-15",
-        "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
-        "suspected_one_word": true,
-        "intraday_range_pct": 0.0
+        "code": "003021",
+        "name": "兆威机电",
+        "price": 109.87,
+        "score": 0.14673109610610696,
+        "prediction_date": "2026-12-17",
+        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
+        "suspected_one_word": false,
+        "intraday_range_pct": 3.875
       },
       {
         "rank": 4,
         "level": 2,
-        "code": "600719",
-        "name": "大连热电",
-        "price": 6.78,
-        "score": 0.5929028975362074,
-        "prediction_date": "2026-12-15",
-        "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
-        "suspected_one_word": true,
-        "intraday_range_pct": 0.0
-      },
-      {
-        "rank": 5,
-        "level": 2,
-        "code": "000409",
-        "name": "云鼎科技",
-        "price": 11.13,
-        "score": 0.3604594045103897,
-        "prediction_date": "2026-12-15",
+        "code": "002133",
+        "name": "广宇集团",
+        "price": 2.77,
+        "score": 0.1140587885398983,
+        "prediction_date": "2026-12-17",
         "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
         "suspected_one_word": false,
-        "intraday_range_pct": 4.15
-      },
-      {
-        "rank": 6,
-        "level": 2,
-        "code": "605011",
-        "name": "杭州热电",
-        "price": 17.56,
-        "score": 0.21915511182260067,
-        "prediction_date": "2026-12-15",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 7.581
-      },
-      {
-        "rank": 7,
-        "level": 2,
-        "code": "003039",
-        "name": "顺控发展",
-        "price": 13.19,
-        "score": 0.18119719111286609,
-        "prediction_date": "2026-12-15",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 8.424
-      },
-      {
-        "rank": 8,
-        "level": 2,
-        "code": "001230",
-        "name": "劲旅环境",
-        "price": 16.21,
-        "score": 0.176764630170058,
-        "prediction_date": "2026-12-15",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 4.41
-      },
-      {
-        "rank": 9,
-        "level": 2,
-        "code": "600396",
-        "name": "华电辽能",
-        "price": 10.13,
-        "score": 0.1760306031413776,
-        "prediction_date": "2026-12-15",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 9.012
+        "intraday_range_pct": 1.19
       }
     ],
     "3": [
       {
         "rank": 1,
         "level": 3,
-        "code": "600797",
-        "name": "浙大网新",
-        "price": 8.94,
-        "score": 0.8402124117994481,
-        "prediction_date": "2026-12-15",
+        "code": "600376",
+        "name": "首开股份",
+        "price": 3.17,
+        "score": 0.7365423753009269,
+        "prediction_date": "2026-12-17",
         "entry_status": "疑似一字板：通常难以买入，禁止把信号当作可成交订单",
         "suspected_one_word": true,
         "intraday_range_pct": 0.0
-      },
-      {
-        "rank": 2,
-        "level": 3,
-        "code": "603191",
-        "name": "望变电气",
-        "price": 13.53,
-        "score": 0.4996615645552541,
-        "prediction_date": "2026-12-15",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 14.146
-      },
-      {
-        "rank": 3,
-        "level": 3,
-        "code": "605179",
-        "name": "一鸣食品",
-        "price": 26.08,
-        "score": 0.4279859070351332,
-        "prediction_date": "2026-12-15",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 7.381
       }
     ],
-    "4": [
-      {
-        "rank": 1,
-        "level": 4,
-        "code": "603370",
-        "name": "华新精科",
-        "price": 33.25,
-        "score": 0.7228414914374451,
-        "prediction_date": "2026-12-15",
-        "entry_status": "已触及涨停：需确认是否开板、盘口和实际成交；不保证买入",
-        "suspected_one_word": false,
-        "intraday_range_pct": 2.812
-      }
-    ],
+    "4": [],
     "5": [],
     "6": []
   },
   "first_to_third": {
     "status": "ok",
     "model_version": "first-board-to-third-v1",
-    "analysis_date": "2026-12-14",
-    "entry_date": "2026-12-15",
-    "target_3plus_date": "2026-12-16",
-    "candidate_n": 33,
+    "analysis_date": "2026-12-16",
+    "entry_date": "2026-12-17",
+    "target_3plus_date": "2026-12-18",
+    "candidate_n": 12,
     "entry_gap_rule": {
       "min_pct": -2.0,
       "max_pct": 3.0,
@@ -312,193 +215,193 @@
     },
     "rank_reach_3plus": [
       {
-        "code": "002364",
-        "name": "中恒电气",
-        "price": 23.64,
-        "p_reach_3plus": 0.19208245345009198,
-        "p_tradeable_3plus": 0.005776948089884165,
+        "code": "601777",
+        "name": "千里科技",
+        "price": 6.78,
+        "p_reach_3plus": 0.0471025171399671,
+        "p_tradeable_3plus": 0.0412902754305627,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 1
       },
       {
-        "code": "605099",
-        "name": "共创草坪",
-        "price": 31.93,
-        "p_reach_3plus": 0.09019427855455607,
-        "p_tradeable_3plus": 0.013263945398731783,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 7
-      },
-      {
-        "code": "603915",
-        "name": "国茂股份",
-        "price": 17.6,
-        "p_reach_3plus": 0.08793678455571202,
-        "p_tradeable_3plus": 0.01311112160121414,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 8
-      },
-      {
-        "code": "601633",
-        "name": "长城汽车",
-        "price": 12.78,
-        "p_reach_3plus": 0.0780458674275379,
-        "p_tradeable_3plus": 0.014835683490890586,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 5
-      },
-      {
-        "code": "001201",
-        "name": "东瑞股份",
-        "price": 22.28,
-        "p_reach_3plus": 0.06553657772390131,
-        "p_tradeable_3plus": 0.010262158791006703,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 5
-      },
-      {
-        "code": "603169",
-        "name": "兰石重装",
-        "price": 6.29,
-        "p_reach_3plus": 0.060413683954817575,
-        "p_tradeable_3plus": 0.024630835845299688,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 1
-      },
-      {
-        "code": "001259",
-        "name": "利仁科技",
-        "price": 36.97,
-        "p_reach_3plus": 0.0575340826825446,
-        "p_tradeable_3plus": 0.005092223575970736,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 7
-      },
-      {
-        "code": "002086",
-        "name": "东方海洋",
-        "price": 6.58,
-        "p_reach_3plus": 0.05548129336862759,
-        "p_tradeable_3plus": 0.011714557939208737,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 8
-      },
-      {
-        "code": "600726",
-        "name": "华电能源",
-        "price": 4.6,
-        "p_reach_3plus": 0.05026111684224542,
-        "p_tradeable_3plus": 0.005128076733074133,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 9
-      },
-      {
-        "code": "002010",
-        "name": "传化智联",
-        "price": 4.73,
-        "p_reach_3plus": 0.05003058074672536,
-        "p_tradeable_3plus": 0.011475633154359371,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 10
-      }
-    ],
-    "rank_tradeable_3plus": [
-      {
-        "code": "603169",
-        "name": "兰石重装",
-        "price": 6.29,
-        "p_reach_3plus": 0.060413683954817575,
-        "p_tradeable_3plus": 0.024630835845299688,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 1
-      },
-      {
-        "code": "603119",
-        "name": "浙江荣泰",
-        "price": 56.24,
-        "p_reach_3plus": 0.04561113485895267,
-        "p_tradeable_3plus": 0.01611470837428285,
+        "code": "000068",
+        "name": "华控赛格",
+        "price": 2.92,
+        "p_reach_3plus": 0.010686847899833577,
+        "p_tradeable_3plus": 0.14434434758829062,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 2
       },
       {
-        "code": "002992",
-        "name": "宝明科技",
-        "price": 28.9,
-        "p_reach_3plus": 0.04382156724783813,
-        "p_tradeable_3plus": 0.01593372181952132,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 3
-      },
-      {
-        "code": "600173",
-        "name": "卧龙新能",
-        "price": 5.52,
-        "p_reach_3plus": 0.04095285291479005,
-        "p_tradeable_3plus": 0.015464755003442155,
+        "code": "603337",
+        "name": "杰克科技",
+        "price": 46.34,
+        "p_reach_3plus": 0.008221709436832429,
+        "p_tradeable_3plus": 0.13217847220031528,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 4
       },
       {
-        "code": "601633",
-        "name": "长城汽车",
-        "price": 12.78,
-        "p_reach_3plus": 0.0780458674275379,
-        "p_tradeable_3plus": 0.014835683490890586,
+        "code": "000546",
+        "name": "金圆股份",
+        "price": 3.93,
+        "p_reach_3plus": 0.007978491143672514,
+        "p_tradeable_3plus": 0.12380248652210153,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 5
       },
       {
-        "code": "603595",
-        "name": "东尼电子",
-        "price": 29.26,
-        "p_reach_3plus": 0.041431105202055556,
-        "p_tradeable_3plus": 0.014272974624032531,
+        "code": "002045",
+        "name": "国光电器",
+        "price": 11.13,
+        "p_reach_3plus": 0.007819883579685258,
+        "p_tradeable_3plus": 0.05222086921517122,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 10
+      },
+      {
+        "code": "002692",
+        "name": "远程股份",
+        "price": 4.17,
+        "p_reach_3plus": 0.006701903918552092,
+        "p_tradeable_3plus": 0.13326679869629784,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 3
+      },
+      {
+        "code": "603933",
+        "name": "睿能科技",
+        "price": 17.97,
+        "p_reach_3plus": 0.006642522081477606,
+        "p_tradeable_3plus": 0.12194251769570398,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 6
       },
       {
-        "code": "605099",
-        "name": "共创草坪",
-        "price": 31.93,
-        "p_reach_3plus": 0.09019427855455607,
-        "p_tradeable_3plus": 0.013263945398731783,
+        "code": "000676",
+        "name": "智度股份",
+        "price": 6.79,
+        "p_reach_3plus": 0.005956486508087172,
+        "p_tradeable_3plus": 0.1808401631060593,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 7
+        "rank": 1
       },
       {
-        "code": "603915",
-        "name": "国茂股份",
-        "price": 17.6,
-        "p_reach_3plus": 0.08793678455571202,
-        "p_tradeable_3plus": 0.01311112160121414,
-        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
-        "rank": 8
-      },
-      {
-        "code": "000993",
-        "name": "闽东电力",
-        "price": 13.13,
-        "p_reach_3plus": 0.03560990618189767,
-        "p_tradeable_3plus": 0.01290528455844786,
+        "code": "000818",
+        "name": "航锦科技",
+        "price": 11.33,
+        "p_reach_3plus": 0.005415390025184243,
+        "p_tradeable_3plus": 0.05942894129679462,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 9
       },
       {
-        "code": "002467",
-        "name": "二六三",
-        "price": 5.79,
-        "p_reach_3plus": 0.04867662493689284,
-        "p_tradeable_3plus": 0.012454895403266044,
+        "code": "603728",
+        "name": "鸣志电器",
+        "price": 60.45,
+        "p_reach_3plus": 0.005333716950203477,
+        "p_tradeable_3plus": 0.11983701473211877,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 7
+      }
+    ],
+    "rank_tradeable_3plus": [
+      {
+        "code": "000676",
+        "name": "智度股份",
+        "price": 6.79,
+        "p_reach_3plus": 0.005956486508087172,
+        "p_tradeable_3plus": 0.1808401631060593,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 1
+      },
+      {
+        "code": "000068",
+        "name": "华控赛格",
+        "price": 2.92,
+        "p_reach_3plus": 0.010686847899833577,
+        "p_tradeable_3plus": 0.14434434758829062,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 2
+      },
+      {
+        "code": "002692",
+        "name": "远程股份",
+        "price": 4.17,
+        "p_reach_3plus": 0.006701903918552092,
+        "p_tradeable_3plus": 0.13326679869629784,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 3
+      },
+      {
+        "code": "603337",
+        "name": "杰克科技",
+        "price": 46.34,
+        "p_reach_3plus": 0.008221709436832429,
+        "p_tradeable_3plus": 0.13217847220031528,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 4
+      },
+      {
+        "code": "000546",
+        "name": "金圆股份",
+        "price": 3.93,
+        "p_reach_3plus": 0.007978491143672514,
+        "p_tradeable_3plus": 0.12380248652210153,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 5
+      },
+      {
+        "code": "603933",
+        "name": "睿能科技",
+        "price": 17.97,
+        "p_reach_3plus": 0.006642522081477606,
+        "p_tradeable_3plus": 0.12194251769570398,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 6
+      },
+      {
+        "code": "603728",
+        "name": "鸣志电器",
+        "price": 60.45,
+        "p_reach_3plus": 0.005333716950203477,
+        "p_tradeable_3plus": 0.11983701473211877,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 7
+      },
+      {
+        "code": "002212",
+        "name": "天融信",
+        "price": 6.97,
+        "p_reach_3plus": 0.004914295691907185,
+        "p_tradeable_3plus": 0.11046138037947148,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 8
+      },
+      {
+        "code": "000818",
+        "name": "航锦科技",
+        "price": 11.33,
+        "p_reach_3plus": 0.005415390025184243,
+        "p_tradeable_3plus": 0.05942894129679462,
+        "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
+        "rank": 9
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "price": 11.13,
+        "p_reach_3plus": 0.007819883579685258,
+        "p_tradeable_3plus": 0.05222086921517122,
         "score_note": "逻辑回归估分；未经独立概率校准，不等同真实概率",
         "rank": 10
       }
     ]
   },
-  "analysis_mode": "盘前：最近已完成交易日日K",
-  "run_at": "2026-12-15T09:02:22+08:00",
-  "quote_snapshot_at": "2026-12-15T09:02:22+08:00",
-  "live_quote_count": null,
-  "source_latest_kline_date": "2026-12-14",
-  "failed": 5
+  "analysis_mode": "盘中最新行情快照（成交量按交易时长估算）",
+  "run_at": "2026-12-16T10:04:37+08:00",
+  "quote_snapshot_at": "2026-12-16T10:04:37+08:00",
+  "live_quote_count": 2589,
+  "source_latest_kline_date": "2026-12-15",
+  "failed": 4
 }
